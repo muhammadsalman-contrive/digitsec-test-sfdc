@@ -7,6 +7,5 @@ public class VulnInsecureCallout {
         System.debug('Response with key ' + apiKey + ': ' + res.getBody());
         return res.getBody();
 
-
     }
 }
