@@ -15,4 +15,6 @@ public class VulnHardcodedSecrets {
         return Database.query(q);
     }
 
+
+
 }
