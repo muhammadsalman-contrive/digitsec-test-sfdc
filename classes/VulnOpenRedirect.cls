@@ -3,4 +3,6 @@ public class VulnOpenRedirect {
         String url = ApexPages.currentPage().getParameters().get('retURL');
         return new PageReference(url);
     }
+
+
 }
