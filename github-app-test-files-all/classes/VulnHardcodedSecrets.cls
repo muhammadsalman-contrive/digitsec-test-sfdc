@@ -5,4 +5,5 @@ public class VulnHardcodedSecrets {
     public static String getToken() {
         return 'Bearer ' + CLIENT_SECRET;
     }
+
 }
