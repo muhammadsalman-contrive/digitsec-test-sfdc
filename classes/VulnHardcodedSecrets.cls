@@ -8,5 +8,11 @@ public class VulnHardcodedSecrets {
         String q = 'SELECT Id, Name FROM Account WHERE Name = \'' + userInput + '\'';
         return Database.query(q);
     }
+    
+    @AuraEnabled
+    public static List<Account> searchAccounts(String userInput) {
+        String q = 'SELECT Id, Name FROM Account WHERE Name = \'' + userInput + '\'';
+        return Database.query(q);
+    }
 
 }
